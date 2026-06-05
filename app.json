@@ -1,0 +1,30 @@
+{
+  "expo": {
+    "name": "あんしん通報",
+    "slug": "anshin-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "icon": "./assets/icon.png",
+    "splash": {
+      "backgroundColor": "#0f0f0f"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#D32F2F"
+      },
+      "package": "jp.anshin.emergency",
+      "permissions": [
+        "CALL_PHONE",
+        "SEND_SMS",
+        "READ_PHONE_STATE",
+        "MODIFY_AUDIO_SETTINGS",
+        "VIBRATE"
+      ]
+    },
+    "plugins": [
+      "expo-haptics",
+      "expo-sms"
+    ]
+  }
+}
